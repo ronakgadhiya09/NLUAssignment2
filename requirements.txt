@@ -1,0 +1,8 @@
+pdfplumber
+nltk
+numpy
+torch
+matplotlib
+scikit-learn
+gensim
+wordcloud
