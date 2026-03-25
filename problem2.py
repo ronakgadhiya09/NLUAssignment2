@@ -3,13 +3,6 @@
   Character-Level Name Generation — Assignment 2, Problem 2
   Models : Vanilla RNN | Bidirectional LSTM | RNN + Attention
   All models implemented FROM SCRATCH using PyTorch
-  Compatible : Google Colab (GPU)
-=============================================================================
-
-Colab quick-start:
-  !pip install matplotlib
-  # Upload names.txt to /content/names.txt
-  # Then: !python name_gen.py   OR run cells in the notebook version
 =============================================================================
 """
 

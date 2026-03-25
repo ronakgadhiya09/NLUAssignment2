@@ -1,14 +1,7 @@
 """
 =============================================================================
   Word2Vec from Scratch — IIT Jodhpur Corpus  (v2 — improved preprocessing)
-  Assignment 2 | NLP Course
-  Key fixes in v2:
-    • Aggressive stopword removal (NLTK + custom domain stopwords)
-    • Min token length filter (removes single-char garbage)
-    • Frequency-cap subsampling threshold lowered
-    • Higher min_count to remove rare noise
-    • Improved wordcloud (stopword-filtered tokens, plasma colormap)
-    • "exam" → "examination" alias added for probe words
+  Assignment 2 | NLP Course | Problem 1
 =============================================================================
 """
 
